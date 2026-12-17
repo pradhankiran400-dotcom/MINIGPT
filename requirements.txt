@@ -1,0 +1,7 @@
+torch
+tokenizers
+datasets
+numpy
+tqdm
+matplotlib
+gradio
